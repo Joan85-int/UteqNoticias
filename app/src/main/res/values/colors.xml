@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uteq_green">#0A6E18</color>
+    <color name="uteq_green_dark">#053B0C</color>
+    <color name="uteq_green_soft">#E6F4E8</color>
+    <color name="uteq_yellow">#F5C518</color>
+    <color name="fondo">#F0F4F1</color>
+    <color name="placeholder">#DDE6DF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#141A15</color>
+    <color name="text_secondary">#5A665C</color>
+</resources>
